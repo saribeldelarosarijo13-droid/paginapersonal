@@ -1,0 +1,137 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #eef1f5;
+}
+
+/* CONTENEDOR */
+.container {
+    width: 900px;
+    margin: 30px auto 0;
+    display: flex;
+    background: white;
+    box-shadow: 0 10px 25px rgba(196, 154, 154, 0.1);
+    border-radius: 10px 10px 0 0; /* 🔥 SOLO ARRIBA */
+    overflow: hidden;
+}
+/* IZQUIERDA */
+.left {
+    width: 30%;
+    background-color: #2f3e4d;
+    color: white;
+    padding: 25px;
+}
+
+.left img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 15px;
+    border: 3px solid white;
+}
+
+.left section {
+    margin-top: 20px;
+}
+
+.line {
+    border-bottom: 2px solid #aaa;
+    margin-bottom: 10px;
+}
+
+/* BARRAS */
+
+
+
+/* DERECHA */
+.right {
+    width: 70%;
+    padding: 25px;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(135deg, #2f3e4d, #3f566b);
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.header h2 {
+    margin: 5px 0;
+    color: #f4a261;
+}
+
+.header p {
+    font-size: 14px;
+    color: #ddd;
+}
+
+/* TITULOS CON 3 DIVISORES */
+.title-divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 25px 0 15px;
+    font-weight: bold;
+    color: #2f3e4d;
+}
+
+.title-divider::before,
+.title-divider::after {
+    content: "";
+    flex: 1;
+    height: 2px;
+}
+
+.title-divider::before {
+    background: linear-gradient(to right, #f4a261, transparent);
+    margin-right: 10px;
+}
+
+.title-divider::after {
+    background: linear-gradient(to left, #f4a261, transparent);
+    margin-left: 10px;
+}
+
+/* TRABAJOS */
+.job {
+    margin-bottom: 15px;
+}
+
+.job h4 {
+    margin: 0;
+}
+
+.job span {
+    font-size: 13px;
+    color: gray;
+}
+
+.job ul {
+    margin: 5px 0;
+    padding-left: 18px;
+    font-size: 14px;
+}
+
+/* FOOTER */
+.footer {
+    width: 900px;
+    margin: 0 auto 30px;
+    background-color: #2f3e4d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-radius: 0 0 10px 10px; /* 🔥 SOLO ABAJO */
+}
+
+.footer:hover {
+    background-color: #1f2a35;
+}
